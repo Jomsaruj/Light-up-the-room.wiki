@@ -1,3 +1,3 @@
 Welcome to the Light-up-the-room wiki!
-[Vision Statement](Vision Statement)
-[Requirement](Requirement)
+* [Vision Statement](Vision%20Statement)
+* [Requirement](Requirement)
