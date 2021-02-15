@@ -20,17 +20,15 @@
 * ส่งสถานะของหลอดไฟขึ้นไปยัง Backend
 * รับค่าสีหรือสถานะไฟจากผู้ใช้ที่สั่งผ่านระบบ Frontend หรือดิสคอร์ดบอท
 
-
-
-อุปกรณ์ที่ Hardware ต้องใช้
-Raspi   	                     x1  		→ 130,000
-breadboard                      x1                 → 2945
-ESP 32                              x2                 → 43790
-wire                                   x1                 → 6040
-red led                              x4                 → 244
-blue led   			x2 		→ 121
-green led   			x2 		→ 121
-white led   			x2 		→121
-Resistor 330 ohm 	x12		→ 456
-flame sensor.  		X2 		→ 7550
-PIR  				x2 		→ 4380
+## อุปกรณ์ที่ Hardware ต้องใช้
+* Raspi   	                   
+* breadboard                     
+* ESP 32                            
+* wire                                 
+* red led                             
+* blue led   			
+* green led   			
+* white led   			
+* Resistor 330 ohm 	
+* flame sensor.  		
+* PIR  				
