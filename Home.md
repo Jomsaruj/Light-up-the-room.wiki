@@ -3,4 +3,4 @@ Welcome to the Light-up-the-room wiki!
 * [Requirement](Requirement)
 
 iteration
-* [iteration1](../../wiki/Iteration%201%20Plan)
+* [Iteration 1](../../wiki/Iteration%201%20Plan)
